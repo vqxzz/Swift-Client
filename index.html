@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swift Client — a lightweight Minecraft: Java Edition launcher</title>
+  <meta name="description" content="Swift Client is a fast, native Minecraft: Java Edition launcher written in Rust. Official downloads, Microsoft sign-in, verified files and no browser engine.">
+  <meta property="og:title" content="Swift Client">
+  <meta property="og:description" content="A lightweight, native Minecraft: Java Edition launcher written in Rust.">
+  <meta property="og:image" content="assets/shot-home.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Swift Client home">
+        <img src="assets/logo.png" alt="" width="30" height="30">
+        <span>SWIFT CLIENT</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#signin">Sign-in</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="btn btn-small btn-primary" data-download type="button">Download</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow reveal">Minecraft: Java Edition launcher</p>
+        <h1 class="reveal">Launch faster.<br><span class="muted">Carry less.</span></h1>
+        <p class="lead reveal">Swift Client is a native launcher written in Rust. It downloads the official game files, checks every one of them, and gets out of the way while you play.</p>
+        <div class="hero-actions reveal">
+          <button class="btn btn-primary btn-large" data-download type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+            Download for Windows
+          </button>
+          <a class="btn btn-ghost btn-large" href="#features">See what it does</a>
+        </div>
+        <p class="fineprint reveal">Windows 10 / 11 · 64-bit · ~9 MB single executable</p>
+
+        <div class="window reveal" id="shot">
+          <img src="assets/shot-home.png" alt="Swift Client home screen with a large Play button, installation details and launch history" width="1180" height="760">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <h2 class="heading reveal">Features</h2>
+        <p class="section-lead reveal">Everything a launcher needs, and nothing running in the background that doesn't.</p>
+        <div class="grid">
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+            <h3>Native and light</h3>
+            <p>Built with Rust and a GPU-drawn interface. No Electron, no embedded browser, one small executable.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+            <h3>Parallel downloads</h3>
+            <p>Downloads files in parallel, with live speed and ETA. Pause, resume and automatic retry.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <h3>Verified files</h3>
+            <p>Every file is checked against Mojang's size and SHA-1 hash before it is used. One click repairs damaged installs.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"/></svg>
+            <h3>Every version</h3>
+            <p>Releases, snapshots, betas and alphas from the official manifest. Fabric profiles you have already installed work too.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/></svg>
+            <h3>Installations</h3>
+            <p>Separate profiles with their own version, game folder, Java, memory, JVM arguments and window size.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v5l-4 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-4-9V3"/></svg>
+            <h3>Java handled</h3>
+            <p>Finds installed Java, picks the version each release needs, and can download Mojang's official runtime for you.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            <h3>Performance controls</h3>
+            <p>Memory sliders, G1 and ZGC presets, custom JVM arguments and process priority. No fake FPS promises.</p>
+          </article>
+          <article class="card reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
+            <h3>Clear logs</h3>
+            <p>Live game output and launcher logs with search. If the game crashes, the logs open so you can see why.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="wrap">
+        <h2 class="heading reveal">Screens</h2>
+        <div class="tabs reveal" role="tablist" aria-label="Screenshots">
+          <button class="tab active" role="tab" aria-selected="true" data-shot="assets/shot-home.png" data-alt="Swift Client home screen">Home</button>
+          <button class="tab" role="tab" aria-selected="false" data-shot="assets/shot-versions.png" data-alt="Swift Client installations list">Versions</button>
+        </div>
+        <div class="window reveal">
+          <img id="screen" src="assets/shot-home.png" alt="Swift Client home screen" width="1180" height="760" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="signin">
+      <div class="wrap split">
+        <div>
+          <h2 class="heading reveal">Sign-in done properly</h2>
+          <p class="section-lead reveal">Swift Client uses Microsoft's official device-code sign-in. You type your password on microsoft.com, never into the launcher.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span>01</span><div><h3>Get a code</h3><p>Press Sign in. The launcher shows a short code.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Approve on Microsoft</h3><p>Enter the code at microsoft.com/link and sign in there.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Play</h3><p>Your tokens are saved in Windows Credential Manager and refreshed automatically.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <h2 class="heading reveal">FAQ</h2>
+        <details class="faq reveal">
+          <summary>Do I need to own Minecraft?</summary>
+          <p>Yes. Swift Client requires a Microsoft account that owns Minecraft: Java Edition. There is no offline or cracked mode.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Will it touch my worlds?</summary>
+          <p>No. Saves, resource packs and options stay in your game folder. Deleting a version or an installation never removes them.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Does it make Minecraft run faster?</summary>
+          <p>The launcher itself is light, and it gives you sensible memory and garbage-collector presets. In-game FPS depends on the game, your settings and your hardware, so we don't promise numbers.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>Can I use it alongside the official launcher?</summary>
+          <p>Yes. By default it uses the same <code>.minecraft</code> folder and reuses files that are already downloaded and valid.</p>
+        </details>
+        <details class="faq reveal">
+          <summary>What about Linux and macOS?</summary>
+          <p>Windows comes first. The code is structured so Linux and macOS builds can follow.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap cta-inner reveal">
+        <img src="assets/logo.png" alt="" width="64" height="64">
+        <h2>Ready when you are.</h2>
+        <button class="btn btn-primary btn-large" data-download type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+          Download for Windows
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Swift Client</span>
+      <span class="muted">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+    <div><strong>Releasing soon!</strong><span>Swift Client isn't available to download just yet.</span></div>
+  </div>
+</body>
+</html>
